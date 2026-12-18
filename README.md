@@ -1,8 +1,8 @@
-# STARFORGE DUEL
+# STARFORGE DUEL — chain same-suit cards, counter the telegraphed blow
 
-![make.fun](https://img.shields.io/badge/make.fun-best--card--game--20261218--0000-7b3fd4)
-![repo](https://img.shields.io/badge/GitHub-CleoGloria%2Fcard--game--01-26303a)
-![license](https://img.shields.io/badge/license-MIT-2e9e4f)
+[![make.fun · best-card-game-20261218-0000](https://make.fun/badge/best-card-game-20261218-0000.svg)](https://make.fun/bounty/best-card-game-20261218-0000) [![rank](https://make.fun/badge/best-card-game-20261218-0000/CleoGloria/card-game-01/rank.svg)](https://make.fun/bounty/best-card-game-20261218-0000) [![reward](https://make.fun/badge/best-card-game-20261218-0000/CleoGloria/card-game-01/reward.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
+
+Entered in [Make the best card game](https://make.fun/bounty/best-card-game-20261218-0000) on make.fun.
 
 **Chain same-suit cards to forge a constellation — counter the foe's telegraphed blow.**
 
